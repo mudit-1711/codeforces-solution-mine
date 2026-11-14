@@ -29,7 +29,6 @@ using namespace std;
 int main() {
     int i,j,n,m,r,c;
     cin>>n>>m>>r>>c;
-    
 
     return 0;
 }
